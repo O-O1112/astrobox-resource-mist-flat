@@ -1,0 +1,62 @@
+{
+  "item": {
+    "id": "mistflat",
+    "restype": "res_pack",
+    "name": "晨雾纯平",
+    "description": "晨雾纯平（Mist Flat）是一款完全免费开源的 Canopus / Corona 桌面图标包（基于 Xiaomi 官方原图真实轮廓提取重塑）。\n\n主要特色\n- 忠于官方原版形状：全部 36 颗系统桌面图标自 Xiaomi Vela 5.0 官方图标提取几何轮廓与识别语言，零瞎猜重画，功能一眼辨识\n- 明亮舒畅的 2D 纯平粉彩：告别暗沉与厚重 3D 球面反光，改用柔亮清透的粉彩圆盘搭配饱和品牌色前景，在 AMOLED 黑色表盘上干净轻盈\n- 官方工具链合规编码：以官方 Rust corona-core v0.2.5 编译为标准 112x112 LVGL v9 I8 / I8-RLE，并通过 corona inspect 与像素反解码校验\n- 双端完整覆盖：支持 Xiaomi Smart Band 10 Pro（含调试开关，另赠 Canopus 管理器图标）与 Smart Band 11 / 11 NFC（含翻页器）",
+    "preview": [
+      "media/astrobox_cover.jpg",
+      "media/astrobox_preview_1.jpg",
+      "media/astrobox_preview_2.jpg",
+      "media/astrobox_preview_3.jpg"
+    ],
+    "icon": "media/icon_192_circle.png",
+    "cover": "media/astrobox_cover.jpg",
+    "author": [
+      {
+        "name": "bandbbs_1803777",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "开源源码与生成脚本",
+      "url": "https://github.com/O-O1112/mist-flat-icons",
+      "icon": "code"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/mist_flat-xmb10p.crpack",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/mist_flat-xmb11.crpack",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/mist_flat-xmb11.crpack",
+      "versionCode": 1
+    }
+  },
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        }
+      ],
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "canopus_corona"
+        }
+      ]
+    }
+  }
+}
